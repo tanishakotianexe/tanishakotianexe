@@ -1,23 +1,27 @@
 
 <div align="center">
 
-<!-- ANIMATED PREMIUM HEADER -->
+<!-- ANIMATED HEADER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0D061F,25:24103F,50:512B81,75:7544BC,100:A78BFA&text=Tanisha%20Kotian&fontColor=F5EFFF&fontSize=48&fontAlignY=38&desc=Data%20Science%20%7C%20Artificial%20Intelligence%20%7C%20Development&descAlignY=60&descSize=17&animation=twinkling" alt="Tanisha Kotian"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0D061F,25:24103F,50:512B81,75:7544BC,100:A78BFA&text=Tanisha%20Kotian&fontColor=F5EFFF&fontSize=48&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Data%20Science%20%7C%20Development&descAlignY=60&descSize=17&animation=twinkling" alt="Tanisha Kotian"/>
 
-<!-- ANIMATED INTRODUCTION -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=650&lines=Where+curiosity+meets+creativity.;Exploring+the+universe+of+technology.;Turning+little+ideas+into+reality.;Always+learning.+Always+creating." alt="Animated introduction"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=650&lines=Exploring+the+universe+of+technology;Where+curiosity+meets+creativity;Transforming+ideas+into+intelligent+solutions;Always+learning.+Always+creating." alt="Animated introduction"/>
-
-<br>
-
-<!-- ANIMATED SPACE VISUAL -->
-
-<img src="https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif" width="100%" alt="Space animation"/>
+<!-- KEYBOARD CAT -->
 
 <br>
 
-A curated collection of projects exploring artificial intelligence, data science and software development.
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="280" alt="Cat furiously typing on a keyboard"/>
+
+<br>
+
+<sub><i>Me turning caffeine into questionable amounts of code.</i></sub>
+
+<br><br>
+
+A little corner of the internet where curiosity becomes code.
+
+A collection of projects exploring AI, data science and creative problem-solving.
 
 <br>
 
@@ -35,17 +39,17 @@ A curated collection of projects exploring artificial intelligence, data science
 
 <br>
 
-<!-- NEON ANIMATED DIVIDER -->
+<!-- ANIMATED DIVIDER -->
 
 <img width="100%" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e335-4864-4171-9eb4-bd0070cc259c.gif" alt="Animated divider"/>
 
-<!-- PROJECT SECTION -->
+<!-- SELECTED PROJECTS -->
 
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=85&color=0:140A2E,50:512B81,100:140A2E&text=Selected%20Projects&fontColor=F5EFFF&fontSize=28&animation=fadeIn" alt="Selected Projects"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=B794F4&center=true&vCenter=true&width=550&lines=A+collection+of+ideas+turned+into+reality;Explore+the+projects+below" alt="Project introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=B794F4&center=true&vCenter=true&width=550&lines=Little+ideas.+Meaningful+possibilities.;Explore+my+universe+of+projects." alt="Project introduction"/>
 
 </div>
 
@@ -53,15 +57,19 @@ A curated collection of projects exploring artificial intelligence, data science
 <tr>
 <td width="50%" valign="top" align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=90&color=0:24103F,100:7544BC&text=Aftertone&fontColor=F5EFFF&fontSize=28&animation=fadeIn" alt="Aftertone"/>
+<a href="https://github.com/tanishakotianexe?tab=repositories&q=Aftertone">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=100&color=0:24103F,100:7544BC&text=Aftertone&fontColor=F5EFFF&fontSize=28&animation=fadeIn" alt="Aftertone"/>
+</a>
 
-**Generative AI and NLP**
+<h4>Generative AI and NLP</h4>
 
-Transforming emotions into music and visual experiences.
+<p>Transforming emotions into music and visual experiences.</p>
 
-`Python` `NLP` `Generative AI`
+<code>Python</code>
+<code>NLP</code>
+<code>Generative AI</code>
 
-<br>
+<br><br>
 
 <a href="https://github.com/tanishakotianexe?tab=repositories&q=Aftertone" title="Explore Aftertone">
 <img src="https://img.shields.io/badge/Explore_Project-512B81?style=for-the-badge&logo=github&logoColor=E9D5FF" alt="Explore Aftertone"/>
@@ -70,15 +78,18 @@ Transforming emotions into music and visual experiences.
 </td>
 <td width="50%" valign="top" align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=90&color=0:24103F,100:7544BC&text=HarvestWise&fontColor=F5EFFF&fontSize=28&animation=fadeIn" alt="HarvestWise"/>
+<a href="https://github.com/tanishakotianexe?tab=repositories&q=HarvestWise">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=100&color=0:24103F,100:7544BC&text=HarvestWise&fontColor=F5EFFF&fontSize=28&animation=fadeIn" alt="HarvestWise"/>
+</a>
 
-**Predictive Analytics**
+<h4>Predictive Analytics</h4>
 
-Supporting smarter agricultural decisions through data.
+<p>Supporting smarter agricultural decisions through data.</p>
 
-`Machine Learning` `Analytics`
+<code>Machine Learning</code>
+<code>Analytics</code>
 
-<br>
+<br><br>
 
 <a href="https://github.com/tanishakotianexe?tab=repositories&q=HarvestWise" title="Explore HarvestWise">
 <img src="https://img.shields.io/badge/Explore_Project-512B81?style=for-the-badge&logo=github&logoColor=E9D5FF" alt="Explore HarvestWise"/>
@@ -90,15 +101,18 @@ Supporting smarter agricultural decisions through data.
 <tr>
 <td width="50%" valign="top" align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=90&color=0:24103F,100:7544BC&text=VisionGuard&fontColor=F5EFFF&fontSize=28&animation=fadeIn" alt="VisionGuard"/>
+<a href="https://github.com/tanishakotianexe?tab=repositories&q=VisionGuard">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=100&color=0:24103F,100:7544BC&text=VisionGuard&fontColor=F5EFFF&fontSize=28&animation=fadeIn" alt="VisionGuard"/>
+</a>
 
-**Computer Vision**
+<h4>Computer Vision</h4>
 
-Exploring the detection of AI-generated imagery.
+<p>Exploring the detection of AI-generated imagery.</p>
 
-`Computer Vision` `Machine Learning`
+<code>Computer Vision</code>
+<code>Machine Learning</code>
 
-<br>
+<br><br>
 
 <a href="https://github.com/tanishakotianexe?tab=repositories&q=VisionGuard" title="Explore VisionGuard">
 <img src="https://img.shields.io/badge/Explore_Project-512B81?style=for-the-badge&logo=github&logoColor=E9D5FF" alt="Explore VisionGuard"/>
@@ -107,15 +121,18 @@ Exploring the detection of AI-generated imagery.
 </td>
 <td width="50%" valign="top" align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=90&color=0:24103F,100:7544BC&text=NutriMatch&fontColor=F5EFFF&fontSize=28&animation=fadeIn" alt="NutriMatch"/>
+<a href="https://github.com/tanishakotianexe?tab=repositories&q=NutriMatch">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=100&color=0:24103F,100:7544BC&text=NutriMatch&fontColor=F5EFFF&fontSize=28&animation=fadeIn" alt="NutriMatch"/>
+</a>
 
-**Recommendation Systems**
+<h4>Recommendation Systems</h4>
 
-Connecting nutritional requirements with personalized food recommendations.
+<p>Connecting nutritional needs with personalized food recommendations.</p>
 
-`Python` `Recommendation Systems`
+<code>Python</code>
+<code>Recommendation Systems</code>
 
-<br>
+<br><br>
 
 <a href="https://github.com/tanishakotianexe?tab=repositories&q=NutriMatch" title="Explore NutriMatch">
 <img src="https://img.shields.io/badge/Explore_Project-512B81?style=for-the-badge&logo=github&logoColor=E9D5FF" alt="Explore NutriMatch"/>
@@ -127,15 +144,18 @@ Connecting nutritional requirements with personalized food recommendations.
 <tr>
 <td width="50%" valign="top" align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=90&color=0:24103F,100:7544BC&text=Health%20Analytics&fontColor=F5EFFF&fontSize=24&animation=fadeIn" alt="Health Analytics"/>
+<a href="https://github.com/tanishakotianexe?tab=repositories&q=health">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=100&color=0:24103F,100:7544BC&text=Health%20Analytics&fontColor=F5EFFF&fontSize=24&animation=fadeIn" alt="Health Analytics"/>
+</a>
 
-**Data Analytics**
+<h4>Data Analytics</h4>
 
-Uncovering meaningful insights through healthcare data visualization.
+<p>Uncovering meaningful insights through healthcare data visualization.</p>
 
-`Analytics` `Visualization`
+<code>Analytics</code>
+<code>Visualization</code>
 
-<br>
+<br><br>
 
 <a href="https://github.com/tanishakotianexe?tab=repositories&q=health" title="Explore Health Analytics">
 <img src="https://img.shields.io/badge/Explore_Project-512B81?style=for-the-badge&logo=github&logoColor=E9D5FF" alt="Explore Health Analytics"/>
@@ -144,15 +164,18 @@ Uncovering meaningful insights through healthcare data visualization.
 </td>
 <td width="50%" valign="top" align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=90&color=0:24103F,100:7544BC&text=Elderly%20Monitoring&fontColor=F5EFFF&fontSize=23&animation=fadeIn" alt="Elderly Monitoring"/>
+<a href="https://github.com/tanishakotianexe?tab=repositories&q=elderly">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=100&color=0:24103F,100:7544BC&text=Elderly%20Monitoring&fontColor=F5EFFF&fontSize=23&animation=fadeIn" alt="Elderly Monitoring"/>
+</a>
 
-**Intelligent Monitoring**
+<h4>Intelligent Monitoring</h4>
 
-Exploring technology-driven solutions for everyday care.
+<p>Exploring technology-driven solutions for everyday care.</p>
 
-`IoT` `Healthcare`
+<code>IoT</code>
+<code>Healthcare</code>
 
-<br>
+<br><br>
 
 <a href="https://github.com/tanishakotianexe?tab=repositories&q=elderly" title="Explore Elderly Monitoring">
 <img src="https://img.shields.io/badge/Explore_Project-512B81?style=for-the-badge&logo=github&logoColor=E9D5FF" alt="Explore Elderly Monitoring"/>
@@ -176,7 +199,7 @@ Exploring technology-driven solutions for everyday care.
 
 <img width="100%" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e335-4864-4171-9eb4-bd0070cc259c.gif" alt="Animated divider"/>
 
-<!-- TECHNOLOGY SECTION -->
+<!-- TECHNICAL TOOLBOX -->
 
 <div align="center">
 
@@ -184,15 +207,13 @@ Exploring technology-driven solutions for everyday care.
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=C4B5FD&center=true&vCenter=true&width=550&lines=Tools+for+turning+ideas+into+reality;Building.+Experimenting.+Discovering." alt="Technical introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=C4B5FD&center=true&vCenter=true&width=550&lines=Tools+for+turning+ideas+into+reality.;Building.+Experimenting.+Discovering." alt="Technical introduction"/>
 
-<br>
-
-### Languages and Development
+<h3>Languages and Development</h3>
 
 <img src="https://skillicons.dev/icons?i=python,java,spring,mysql,aws,docker,git,github&theme=dark&perline=8" alt="Languages and development tools"/>
 
-### Artificial Intelligence and Data Science
+<h3>Artificial Intelligence and Data Science</h3>
 
 <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv&theme=dark&perline=4" alt="AI tools"/>
 
@@ -202,7 +223,7 @@ Exploring technology-driven solutions for everyday care.
 <img src="https://img.shields.io/badge/NumPy-24103F?style=for-the-badge&logo=numpy&logoColor=C4B5FD" alt="NumPy"/>
 <img src="https://img.shields.io/badge/Jupyter-24103F?style=for-the-badge&logo=jupyter&logoColor=C4B5FD" alt="Jupyter"/>
 
-### Development Environment
+<h3>Development Environment</h3>
 
 <img src="https://skillicons.dev/icons?i=vscode,postman,gitlab&theme=dark&perline=3" alt="Development environment"/>
 
@@ -212,39 +233,39 @@ Exploring technology-driven solutions for everyday care.
 
 <img width="100%" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e335-4864-4171-9eb4-bd0070cc259c.gif" alt="Animated divider"/>
 
-<!-- INTERESTS SECTION -->
+<!-- AREAS OF EXPLORATION -->
 
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=85&color=0:140A2E,50:512B81,100:140A2E&text=Areas%20of%20Exploration&fontColor=F5EFFF&fontSize=28&animation=fadeIn" alt="Areas of Exploration"/>
 
-<br>
+<br><br>
 
 <table>
 <tr>
-<td width="33%" align="center">
+<td width="33%" align="center" valign="top">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=75&color=0:24103F,100:512B81&text=AI&fontColor=E9D5FF&fontSize=30&animation=twinkling" alt="Artificial Intelligence"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=85&color=0:24103F,100:512B81&text=AI&fontColor=E9D5FF&fontSize=30&animation=twinkling" alt="Artificial Intelligence"/>
 
-**Artificial Intelligence**
+<h4>Artificial Intelligence</h4>
 
 Intelligent systems and generative applications.
 
 </td>
-<td width="33%" align="center">
+<td width="33%" align="center" valign="top">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=75&color=0:24103F,100:512B81&text=DATA&fontColor=E9D5FF&fontSize=30&animation=twinkling" alt="Data Science"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=85&color=0:24103F,100:512B81&text=DATA&fontColor=E9D5FF&fontSize=30&animation=twinkling" alt="Data Science"/>
 
-**Data Science**
+<h4>Data Science</h4>
 
 Discovering patterns and meaningful insights.
 
 </td>
-<td width="33%" align="center">
+<td width="33%" align="center" valign="top">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=75&color=0:24103F,100:512B81&text=DEV&fontColor=E9D5FF&fontSize=30&animation=twinkling" alt="Development"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=85&color=0:24103F,100:512B81&text=DEV&fontColor=E9D5FF&fontSize=30&animation=twinkling" alt="Development"/>
 
-**Development**
+<h4>Development</h4>
 
 Building thoughtful and practical solutions.
 
@@ -260,25 +281,32 @@ Building thoughtful and practical solutions.
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=B794F4&background=140A2EFF&center=true&vCenter=true&width=650&height=75&lines=%3E+initializing+creativity...;%3E+exploring+new+possibilities...;%3E+transforming+ideas+into+code...;%3E+the+journey+continues..." alt="Animated terminal"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=B794F4&background=140A2EFF&center=true&vCenter=true&width=750&height=80&lines=%3E+initializing+creativity...;%3E+loading+coffee...;%3E+debugging+the+universe...;%3E+transforming+ideas+into+code...;%3E+the+journey+continues..." alt="Animated terminal"/>
 
 </div>
 
 <br>
 
-<!-- CONTACT SECTION -->
+<img width="100%" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e335-4864-4171-9eb4-bd0070cc259c.gif" alt="Animated divider"/>
+
+<!-- CONTACT -->
 
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=85&color=0:140A2E,50:512B81,100:140A2E&text=Let's%20Connect&fontColor=F5EFFF&fontSize=28&animation=fadeIn" alt="Connect"/>
 
-<br>
+<br><br>
 
-<a href="https://www.linkedin.com/in/tanishakotian/">
+<a href="https://www.linkedin.com/in/tanishakotian/" title="Connect with me on LinkedIn">
 <img src="https://img.shields.io/badge/LinkedIn-512B81?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="mailto:tanishakotian.work@gmail.com">
+
+<a href="mailto:tanishakotian.work@gmail.com" title="Send me an email">
 <img src="https://img.shields.io/badge/Email-512B81?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<a href="https://github.com/tanishakotianexe?tab=repositories" title="Explore my projects">
+<img src="https://img.shields.io/badge/GitHub-512B81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <br><br>
