@@ -1,94 +1,90 @@
 
 <div align="center">
 
-<!-- ✦ GALAXY HEADER ✦ -->
+<!-- GALAXY HEADER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080312,30:241046,60:7B2CBF,100:C77DFF&height=250&section=header&text=Tanisha%20Kotian&fontSize=50&fontColor=F3D9FF&animation=twinkling&fontAlignY=38&desc=Welcome%20to%20my%20little%20universe&descAlignY=60&descSize=18" alt="Galaxy Header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B20,40:211447,75:573B8A,100:B79CED&height=240&section=header&text=Tanisha%20Kotian&fontSize=48&fontColor=F4EFFF&animation=twinkling&fontAlignY=40&desc=A%20little%20universe%20of%20ideas&descAlignY=62&descSize=17" alt="Tanisha Kotian - A little universe of ideas"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=24&duration=3000&pause=800&color=C77DFF&center=true&vCenter=true&width=650&lines=Hey+there%2C+space+traveller!;Collecting+stars+and+writing+code;Turning+little+ideas+into+constellations;Powered+by+coffee+and+curiosity;Exploring+the+universe+of+AI" alt="Animated Welcome"/>
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=21&duration=3200&pause=1000&color=B79CED&center=true&vCenter=true&width=550&lines=welcome+to+my+little+universe;made+of+curiosity+and+stardust;turning+little+ideas+into+code;exploring+the+unknown" alt="Welcome to my little universe"/>
 
 <br>
 
-<img src="https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif" width="500" alt="Galaxy Animation"/>
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Ringed%20planet/3D/ringed_planet_3d.png" width="125" alt="Saturn illustration"/>
 
-### ✧ somewhere between the stars and a thousand lines of code ✧
+<br>
 
-*Just a curious human exploring AI, data and the infinite possibilities of technology.*
+### somewhere between the stars and a thousand lines of code.
 
-<img src="https://komarev.com/ghpvc/?username=tanishakotianexe&label=Space+Travellers&color=9D4EDD&style=for-the-badge" alt="Profile Views"/>
+A little curiosity, a little creativity, and an endless universe of things to explore.
+
+<br>
+
+<a href="https://www.linkedin.com/in/tanishakotian/">
+<img src="https://img.shields.io/badge/linkedin-17132D?style=for-the-badge&logo=linkedin&logoColor=B79CED" alt="LinkedIn"/>
+</a>
+<a href="mailto:tanishakotian.work@gmail.com">
+<img src="https://img.shields.io/badge/say_hello-17132D?style=for-the-badge&logo=gmail&logoColor=E8B4D5" alt="Email"/>
+</a>
+<a href="https://github.com/tanishakotianexe?tab=repositories">
+<img src="https://img.shields.io/badge/explore-17132D?style=for-the-badge&logo=github&logoColor=B5C8FF" alt="Repositories"/>
+</a>
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/tanishakotian/">
-<img src="https://img.shields.io/badge/LinkedIn-240046?style=for-the-badge&logo=linkedin&logoColor=E0AAFF" alt="LinkedIn"/>
-</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080B20,50:B79CED,100:080B20&height=2" alt="Cosmic divider"/>
 
-<a href="mailto:tanishakotian.work@gmail.com">
-<img src="https://img.shields.io/badge/Send_a_Signal-5A189A?style=for-the-badge&logo=gmail&logoColor=FFB3DE" alt="Email"/>
-</a>
+<!-- PROJECT GALAXY -->
 
-</div>
+## 01 / the project universe
 
-<!-- ✦ ANIMATED DIVIDER ✦ -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080312,50:C77DFF,100:080312&height=3" alt="Divider"/>
-
-<div align="center">
-
-## 🪐 My Little Project Universe
-
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&size=18&duration=2800&pause=1000&color=E0AAFF&center=true&vCenter=true&width=550&lines=Every+project+is+a+little+planet;Choose+a+planet+to+begin+your+journey;The+universe+is+yours+to+explore!" alt="Project Galaxy"/>
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&size=17&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=500&lines=every+idea+is+a+little+star;pick+a+project+and+explore" alt="Explore my projects"/>
 
 </div>
-
-<!-- ✦ PROJECT PLANETS ✦ -->
 
 <table>
 <tr>
-
 <td width="50%" align="center">
 
-<h3>🎧 AFTERTONE</h3>
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Headphone/3D/headphone_3d.png" width="95" alt="Headphones"/>
 
-<a href="https://github.com/tanishakotianexe?tab=repositories&q=Aftertone" title="Discover the constellation of emotions">
-<img width="110" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f3a7.svg" alt="Headphones"/>
-</a>
+<h3>Aftertone</h3>
 
-<h4>✦ The Planet of Emotions ✦</h4>
+<i>the planet of emotions</i>
 
-Turning human emotions into music and art through AI.
-
-<img src="https://img.shields.io/badge/NLP-5A189A?style=flat-square"/>
-<img src="https://img.shields.io/badge/Generative_AI-9D4EDD?style=flat-square"/>
-<img src="https://img.shields.io/badge/Python-7B2CBF?style=flat-square"/>
+Turning emotions into music and art.
 
 <br><br>
 
-<a href="https://github.com/tanishakotianexe?tab=repositories&q=Aftertone">
-<img src="https://img.shields.io/badge/✦_Explore_Planet-C77DFF?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/NLP-30234F?style=flat-square"/>
+<img src="https://img.shields.io/badge/Generative_AI-59417C?style=flat-square"/>
+
+<br><br>
+
+<a href="https://github.com/tanishakotianexe?tab=repositories&q=Aftertone" title="Explore Aftertone">
+<img src="https://img.shields.io/badge/explore_project-B79CED?style=for-the-badge&logo=github&logoColor=17132D"/>
 </a>
 
 </td>
 
 <td width="50%" align="center">
 
-<h3>🌱 HARVESTWISE</h3>
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Potted%20plant/3D/potted_plant_3d.png" width="95" alt="Botanical illustration"/>
 
-<a href="https://github.com/tanishakotianexe?tab=repositories&q=HarvestWise" title="Discover the greener planet">
-<img width="110" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f331.svg" alt="Plant"/>
-</a>
+<h3>HarvestWise</h3>
 
-<h4>✦ The Green Planet ✦</h4>
+<i>the green planet</i>
 
-Helping agriculture grow smarter with intelligent predictions.
-
-<img src="https://img.shields.io/badge/Machine_Learning-065F46?style=flat-square"/>
-<img src="https://img.shields.io/badge/Analytics-059669?style=flat-square"/>
+Smarter agriculture through predictive analytics.
 
 <br><br>
 
-<a href="https://github.com/tanishakotianexe?tab=repositories&q=HarvestWise">
-<img src="https://img.shields.io/badge/✦_Explore_Planet-10B981?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Machine_Learning-24483D?style=flat-square"/>
+<img src="https://img.shields.io/badge/Analytics-356854?style=flat-square"/>
+
+<br><br>
+
+<a href="https://github.com/tanishakotianexe?tab=repositories&q=HarvestWise" title="Explore HarvestWise">
+<img src="https://img.shields.io/badge/explore_project-9BD4B5?style=for-the-badge&logo=github&logoColor=17132D"/>
 </a>
 
 </td>
@@ -97,46 +93,46 @@ Helping agriculture grow smarter with intelligent predictions.
 <tr>
 <td align="center">
 
-<h3>🔮 VISIONGUARD</h3>
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Crystal%20ball/3D/crystal_ball_3d.png" width="95" alt="Crystal sphere"/>
 
-<a href="https://github.com/tanishakotianexe?tab=repositories&q=VisionGuard" title="Discover what is real">
-<img width="110" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f52e.svg" alt="Crystal Ball"/>
-</a>
+<h3>VisionGuard</h3>
 
-<h4>✦ The Planet of Illusions ✦</h4>
+<i>the planet of illusions</i>
 
-Exploring the boundary between real and AI-generated imagery.
-
-<img src="https://img.shields.io/badge/Computer_Vision-4338CA?style=flat-square"/>
-<img src="https://img.shields.io/badge/Machine_Learning-6366F1?style=flat-square"/>
+Discovering what is real and AI-generated.
 
 <br><br>
 
-<a href="https://github.com/tanishakotianexe?tab=repositories&q=VisionGuard">
-<img src="https://img.shields.io/badge/✦_Explore_Planet-818CF8?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Computer_Vision-303665?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI-565A99?style=flat-square"/>
+
+<br><br>
+
+<a href="https://github.com/tanishakotianexe?tab=repositories&q=VisionGuard" title="Explore VisionGuard">
+<img src="https://img.shields.io/badge/explore_project-A5B4FC?style=for-the-badge&logo=github&logoColor=17132D"/>
 </a>
 
 </td>
 
 <td align="center">
 
-<h3>🍓 NUTRIMATCH</h3>
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Strawberry/3D/strawberry_3d.png" width="95" alt="Strawberry illustration"/>
 
-<a href="https://github.com/tanishakotianexe?tab=repositories&q=NutriMatch" title="Discover the strawberry planet">
-<img width="110" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f353.svg" alt="Strawberry"/>
-</a>
+<h3>NutriMatch</h3>
 
-<h4>✦ The Strawberry Planet ✦</h4>
+<i>the planet of balance</i>
 
-Finding a little balance in the nutritional universe.
-
-<img src="https://img.shields.io/badge/Python-9D174D?style=flat-square"/>
-<img src="https://img.shields.io/badge/Recommendations-DB2777?style=flat-square"/>
+Finding food that fits your nutritional needs.
 
 <br><br>
 
-<a href="https://github.com/tanishakotianexe?tab=repositories&q=NutriMatch">
-<img src="https://img.shields.io/badge/✦_Explore_Planet-EC4899?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-592B49?style=flat-square"/>
+<img src="https://img.shields.io/badge/Recommendations-87476B?style=flat-square"/>
+
+<br><br>
+
+<a href="https://github.com/tanishakotianexe?tab=repositories&q=NutriMatch" title="Explore NutriMatch">
+<img src="https://img.shields.io/badge/explore_project-E8B4D5?style=for-the-badge&logo=github&logoColor=17132D"/>
 </a>
 
 </td>
@@ -145,46 +141,46 @@ Finding a little balance in the nutritional universe.
 <tr>
 <td align="center">
 
-<h3>💙 HEALTH ANALYTICS</h3>
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bar%20chart/3D/bar_chart_3d.png" width="95" alt="Analytics illustration"/>
 
-<a href="https://github.com/tanishakotianexe?tab=repositories&q=health" title="Discover hidden patterns">
-<img width="110" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4ca.svg" alt="Analytics"/>
-</a>
+<h3>Health Analytics</h3>
 
-<h4>✦ The Planet of Patterns ✦</h4>
+<i>the planet of patterns</i>
 
-Discovering meaningful insights hidden within healthcare data.
-
-<img src="https://img.shields.io/badge/Data_Analytics-155E75?style=flat-square"/>
-<img src="https://img.shields.io/badge/Visualization-0891B2?style=flat-square"/>
+Discovering meaningful insights in healthcare data.
 
 <br><br>
 
-<a href="https://github.com/tanishakotianexe?tab=repositories&q=health">
-<img src="https://img.shields.io/badge/✦_Explore_Planet-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Data_Analytics-234657?style=flat-square"/>
+<img src="https://img.shields.io/badge/Visualization-376D83?style=flat-square"/>
+
+<br><br>
+
+<a href="https://github.com/tanishakotianexe?tab=repositories&q=health" title="Explore Health Analytics">
+<img src="https://img.shields.io/badge/explore_project-9BD7ED?style=for-the-badge&logo=github&logoColor=17132D"/>
 </a>
 
 </td>
 
 <td align="center">
 
-<h3>💌 ELDERLY MONITORING</h3>
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sparkling%20heart/3D/sparkling_heart_3d.png" width="95" alt="Heart illustration"/>
 
-<a href="https://github.com/tanishakotianexe?tab=repositories&q=elderly" title="Discover technology with a heart">
-<img width="110" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f496.svg" alt="Sparkling Heart"/>
-</a>
+<h3>Elderly Monitoring</h3>
 
-<h4>✦ The Planet of Care ✦</h4>
+<i>the planet of care</i>
 
-Making everyday care a little easier through technology.
-
-<img src="https://img.shields.io/badge/IoT-9A3412?style=flat-square"/>
-<img src="https://img.shields.io/badge/Healthcare-EA580C?style=flat-square"/>
+Making everyday care a little easier.
 
 <br><br>
 
-<a href="https://github.com/tanishakotianexe?tab=repositories&q=elderly">
-<img src="https://img.shields.io/badge/✦_Explore_Planet-FB923C?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/IoT-593E35?style=flat-square"/>
+<img src="https://img.shields.io/badge/Healthcare-94624D?style=flat-square"/>
+
+<br><br>
+
+<a href="https://github.com/tanishakotianexe?tab=repositories&q=elderly" title="Explore Elderly Monitoring">
+<img src="https://img.shields.io/badge/explore_project-F0C5AE?style=for-the-badge&logo=github&logoColor=17132D"/>
 </a>
 
 </td>
@@ -196,199 +192,148 @@ Making everyday care a little easier through technology.
 <br>
 
 <a href="https://github.com/tanishakotianexe?tab=repositories">
-<img src="https://img.shields.io/badge/🌌_Explore_the_Entire_Galaxy-7B2CBF?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/discover_the_rest_of_the_universe-30234F?style=for-the-badge&logo=github&logoColor=B79CED"/>
 </a>
-
-</div>
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080312,50:C77DFF,100:080312&height=3" alt="Divider"/>
-
-<!-- ✦ CUTE CODING COMPANION ✦ -->
-
-<div align="center">
-
-## 🐈‍⬛ My Little Coding Companion
-
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="230" alt="Cat Coding"/>
-
-*Currently debugging the universe...*
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2200&pause=800&color=FFB3DE&center=true&vCenter=true&width=500&lines=initializing+curiosity...;loading+creativity...;collecting+stardust...;compiling+little+ideas...;mission+successful!" alt="Coding Animation"/>
-
-</div>
-
-<!-- ✦ TECH STACK ✦ -->
-
-<div align="center">
-
-## 🚀 My Cosmic Toolbox
-
-*Little tools for big adventures.*
-
-<h4>🌙 Programming & Development</h4>
-
-<img src="https://skillicons.dev/icons?i=python,java,spring,mysql,aws,docker,git,github&theme=dark&perline=8" alt="Programming Tools"/>
-
-<h4>🔮 AI & Machine Learning</h4>
-
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv&theme=dark&perline=8" alt="Machine Learning Tools"/>
-
-<h4>✨ Creative Development</h4>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,vscode,postman,gitlab&theme=dark&perline=8" alt="Development Tools"/>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Pandas-240046?style=for-the-badge&logo=pandas&logoColor=E0AAFF"/>
-<img src="https://img.shields.io/badge/NumPy-3C096C?style=for-the-badge&logo=numpy&logoColor=E0AAFF"/>
-<img src="https://img.shields.io/badge/Jupyter-5A189A?style=for-the-badge&logo=jupyter&logoColor=FFB3DE"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080B20,50:B79CED,100:080B20&height=2" alt="Cosmic divider"/>
+
+<!-- SPACE COMPANION -->
+
+## 02 / somewhere in outer space
+
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png" width="110" alt="Little rocket"/>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=800&color=B79CED&center=true&vCenter=true&width=500&lines=initializing+little+universe...;collecting+stardust...;loading+creative+ideas...;building+something+new...;ready+for+liftoff!" alt="Animated mission control"/>
+
+<sub>Currently exploring new ideas, one line of code at a time.</sub>
+
+<br><br>
+
+<!-- TECHNOLOGY -->
+
+## 03 / the cosmic toolbox
+
+<img src="https://skillicons.dev/icons?i=python,java,spring,mysql,aws,docker,git,github&theme=dark&perline=8" alt="Programming tools"/>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv,vscode,postman&theme=dark&perline=8" alt="Machine learning tools"/>
+
+<br><br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080B20,50:B79CED,100:080B20&height=2" alt="Cosmic divider"/>
 
 </div>
 
-<br>
-
-<!-- ✦ INTERACTIVE SECRET SECTIONS ✦ -->
+<!-- INTERACTIVE SECTIONS -->
 
 <details>
-<summary>🔮 Unlock a secret constellation</summary>
+<summary><b>01. Open a secret constellation</b></summary>
 
 <br>
 
-### Welcome to my secret universe!
+<div align="center">
 
-| Constellation | Discovery |
-|:---:|:---|
-| 🌙 Luna | Machine Learning |
-| 🪐 Saturn | Software Development |
-| 💫 Andromeda | Data Science |
-| 🌌 Nebula | Generative AI |
-| ⭐ Sirius | Data Visualization |
-| ☄️ Comet | Automation |
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Milky%20way/3D/milky_way_3d.png" width="150" alt="Milky Way illustration"/>
 
-*There's always something new waiting to be discovered.*
+| Constellation | Exploration |
+|:---|:---|
+| Luna | Machine Learning |
+| Andromeda | Data Science |
+| Nebula | Generative AI |
+| Orion | Artificial Intelligence |
+| Sirius | Data Visualization |
+
+<i>There is always something new beyond the horizon.</i>
+
+</div>
 
 </details>
 
 <details>
-<summary>🛸 Incoming transmission from mission control</summary>
+<summary><b>02. Read a message from mission control</b></summary>
 
 <br>
 
-```text
-TRANSMISSION RECEIVED...
-
-Mission: Stay curious
-Objective: Create meaningful things
-Fuel: Coffee and creativity
-Status: Always learning
-
-Destination: The unknown ✦
-```
+    TRANSMISSION RECEIVED
+    ---------------------
+    mission     : stay curious
+    destination : the unknown
+    fuel        : coffee
+    objective   : create something meaningful
+    status      : exploring
 
 </details>
 
 <details>
-<summary>🌠 Make a little wish</summary>
+<summary><b>03. Open a little surprise</b></summary>
 
 <br>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Shooting%20star/3D/shooting_star_3d.png" width="120" alt="Shooting star"/>
+
+<h3>Make a little wish.</h3>
 
 May your code compile,
-your models converge,
-your coffee stay warm,
-and your little ideas become something wonderful.
 
-♡ Sending good cosmic energy your way!
+your models converge,
+
+and your little ideas become wonderful things.
+
+</div>
 
 </details>
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080312,50:C77DFF,100:080312&height=3" alt="Divider"/>
-
-<!-- ✦ GITHUB STATISTICS ✦ -->
-
 <div align="center">
 
-## 🌌 Mapping My Constellations
+<!-- ACTIVITY -->
 
-*One little commit at a time.*
+## 04 / a trail of stardust
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=tanishakotianexe&show_icons=true&hide_border=true&bg_color=0D071C&title_color=C77DFF&text_color=E0AAFF&icon_color=FF85C8&rank_icon=github" alt="GitHub Stats"/>
+<i>little contributions, endless possibilities.</i>
 
-<img width="43%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanishakotianexe&layout=compact&hide_border=true&bg_color=0D071C&title_color=C77DFF&text_color=E0AAFF" alt="Top Languages"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=tanishakotianexe&bg_color=0D1025&color=C4B5FD&line=B79CED&point=F0D0FF&area=true&hide_border=true&custom_title=A%20Trail%20of%20Stardust" alt="GitHub contribution activity"/>
 
 <br><br>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=tanishakotianexe&hide_border=true&background=0D071C&ring=C77DFF&fire=FF85C8&currStreakLabel=E0AAFF&sideLabels=C77DFF&dates=B8A9D6&currStreakNum=B8A9D6&sideNums=E0AAFF" alt="GitHub Streak"/>
-
-<br><br>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tanishakotianexe&bg_color=0D071C&color=E0AAFF&line=C77DFF&point=FF85C8&area=true&hide_border=true&custom_title=My%20Cosmic%20Journey" alt="Activity Graph"/>
-
-</div>
-
-<br>
-
-<!-- ✦ COSMIC TROPHIES ✦ -->
-
-<div align="center">
-
-## ⭐ Stars Collected Along the Way
-
-<img src="https://github-profile-trophy.vercel.app/?username=tanishakotianexe&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=10&margin-h=10" alt="GitHub Trophies"/>
-
-</div>
-
-<br>
-
-<!-- ✦ RANDOM QUOTE ✦ -->
-
-<div align="center">
-
-## 🔭 A Little Cosmic Inspiration
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Quote"/>
-
-</div>
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080312,50:C77DFF,100:080312&height=3" alt="Divider"/>
-
-<!-- ✦ CONNECT ✦ -->
-
-<div align="center">
-
-## 💌 Send a Signal Across the Universe
-
-<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f48c.svg" width="85" alt="Love Letter"/>
-
-<br><br>
-
-<a href="https://www.linkedin.com/in/tanishakotian/" title="Let's connect on LinkedIn">
-<img src="https://img.shields.io/badge/Let's_Connect-240046?style=for-the-badge&logo=linkedin&logoColor=C77DFF"/>
-</a>
-
-<a href="mailto:tanishakotian.work@gmail.com" title="Send me a little hello">
-<img src="https://img.shields.io/badge/Say_Hello-5A189A?style=for-the-badge&logo=gmail&logoColor=FFB3DE"/>
-</a>
-
-<a href="https://github.com/tanishakotianexe?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_More-7B2CBF?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/tanishakotianexe?tab=overview">
+View my GitHub activity
 </a>
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=19&duration=3000&pause=1000&color=E0AAFF&center=true&vCenter=true&width=650&lines=Thanks+for+visiting+my+universe!;May+your+code+compile+and+your+stars+align;Stay+curious+and+keep+creating;Until+our+orbits+cross+again!" alt="Animated Goodbye"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080B20,50:B79CED,100:080B20&height=2" alt="Cosmic divider"/>
 
-### ✧･ﾟ: *✧･ﾟ:* 　　 *:･ﾟ✧*:･ﾟ✧
+<!-- FAREWELL -->
 
-*Made of stardust, curiosity, coffee and a little bit of code.*
+<br>
 
-**♡ See you somewhere among the stars ♡**
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Crescent%20moon/3D/crescent_moon_3d.png" width="100" alt="Little crescent moon"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080312,30:241046,60:7B2CBF,100:C77DFF&height=150&section=footer&animation=twinkling" alt="Galaxy Footer"/>
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&size=20&duration=3500&pause=1000&color=B79CED&center=true&vCenter=true&width=550&lines=thank+you+for+visiting;stay+curious%2C+keep+creating;until+our+orbits+cross+again" alt="Thank you for visiting"/>
+
+<br>
+
+<i>Made of stardust, curiosity and a little bit of code.</i>
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/tanishakotian/">linkedin</a>
+&nbsp;&nbsp; / &nbsp;&nbsp;
+<a href="mailto:tanishakotian.work@gmail.com">email</a>
+&nbsp;&nbsp; / &nbsp;&nbsp;
+<a href="https://github.com/tanishakotianexe?tab=repositories">projects</a>
+
+<br><br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B20,40:211447,75:573B8A,100:B79CED&height=130&section=footer" alt="Galaxy footer"/>
 
 </div>
